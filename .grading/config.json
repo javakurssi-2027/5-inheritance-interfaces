@@ -1,0 +1,46 @@
+{
+  "tests": [
+    {
+      "name": "Part 1.1: ProductTest",
+      "run": "./gradlew test --tests ProductTest",
+      "timeout": "1m",
+      "points": 10
+    },
+    {
+      "name": "Part 1.2: VehicleTest",
+      "run": "./gradlew test --tests VehicleTest",
+      "timeout": "1m",
+      "points": 10
+    },
+    {
+      "name": "Part 2: WebShopTest",
+      "run": "./gradlew test --tests WebShopTest",
+      "timeout": "1m",
+      "points": 20
+    },
+    {
+      "name": "Part 3: CountryTest",
+      "run": "./gradlew test --tests CountryTest",
+      "timeout": "1m",
+      "points": 20
+    },
+    {
+      "name": "Part 4.1: MarkdownExportTest (pizza)",
+      "run": "./gradlew test --tests MarkdownExportTest",
+      "timeout": "1m",
+      "points": 10
+    },
+    {
+      "name": "Part 4.2: ProductMarkdownTest (product)",
+      "run": "./gradlew test --tests ProductMarkdownTest",
+      "timeout": "1m",
+      "points": 10
+    },
+    {
+      "name": "Part 5: dependency injection",
+      "run": "(./gradlew run > .grading/output.tmp 2>&1) && cat .grading/output.tmp && (grep -q '202' .grading/output.tmp || { echo 'Error: The timestamp should be printed.'; exit 1; })",
+      "timeout": "1m",
+      "points": 20
+    }
+  ]
+}
